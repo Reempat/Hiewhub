@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หิ้วเก่ง - บริการรับหิ้วสินค้า</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="bg-yellow-400 p-4 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-gray-900">📦 หิ้วเก่ง!</h1>
+            <ul class="flex space-x-4">
+                <li><a href="#items" class="hover:underline">รายการสินค้า</a></li>
+                <li><a href="#order" class="hover:underline">สั่งหิ้วเลย</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="bg-yellow-100 py-12 text-center">
+        <h2 class="text-4xl font-extrabold mb-2">รับหิ้วทุกอย่างที่ขวางหน้า</h2>
+        <p class="text-gray-600">ค่าหิ้วเริ่มต้น 20 บาท ส่งไว ได้ของชัวร์!</p>
+    </header>
+
+    <section id="items" class="container mx-auto my-10 p-4">
+        <h3 class="text-2xl font-bold mb-6">วันนี้เราไปไหนบ้าง?</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-lg shadow overflow-hidden">
+                <img src="https://via.placeholder.com/400x250" alt="IKEA" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">IKEA บางนา</span>
+                    <h4 class="text-xl font-bold mt-2">รอบส่ง 18 ก.พ. นี้</h4>
+                    <p class="text-gray-500 text-sm">รับหิ้วเฟอร์นิเจอร์ และของตกแต่งบ้าน</p>
+                    <button class="mt-4 w-full bg-yellow-400 font-bold py-2 rounded hover:bg-yellow-500">ดูรายการสินค้า</button>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow overflow-hidden">
+                <img src="https://via.placeholder.com/400x250" alt="Market" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded">ตลาดนัดจตุจักร</span>
+                    <h4 class="text-xl font-bold mt-2">รอบส่ง เสาร์-อาทิตย์</h4>
+                    <p class="text-gray-500 text-sm">รับหิ้วเสื้อผ้า และต้นไม้</p>
+                    <button class="mt-4 w-full bg-yellow-400 font-bold py-2 rounded hover:bg-yellow-500">ดูรายการสินค้า</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="container mx-auto my-10 p-4 max-w-2xl">
+        <div class="bg-white p-8 rounded-xl shadow-lg border-2 border-yellow-400">
+            <h3 class="text-2xl font-bold mb-6 text-center">📝 ฝากหิ้วสินค้า</h3>
+            <form action="#" method="POST" class="space-y-4">
+                <div>
+                    <label class="block font-medium">ชื่อ-นามสกุล</label>
+                    <input type="text" class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-yellow-400" placeholder="ระบุชื่อของคุณ">
+                </div>
+                <div>
+                    <label class="block font-medium">รายละเอียดสินค้า / ลิงก์รูปภาพ</label>
+                    <textarea class="w-full p-2 border rounded" rows="4" placeholder="เช่น โคมไฟ IKEA รุ่น... จำนวน 1 ชิ้น"></textarea>
+                </div>
+                <div>
+                    <label class="block font-medium">ที่อยู่ในการจัดส่ง</label>
+                    <textarea class="w-full p-2 border rounded" rows="2"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-black text-white font-bold py-3 rounded-lg hover:bg-gray-800 transition">ส่งคำขอฝากหิ้ว</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="text-center py-6 text-gray-400 text-sm">
+        &copy; 2026 หิ้วเก่ง Service. All rights reserved.
+    </footer>
+
+</body>
+</html>
